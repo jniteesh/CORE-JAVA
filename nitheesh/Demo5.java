@@ -1,0 +1,15 @@
+package nitheesh;
+
+public class Demo5 {
+	static int display() {
+		int a=10;
+		int b=10;
+		int sum=a+b;
+		return sum;
+	}
+	public static void main(String[] args) {
+		int f=display();
+		System.out.println(f);
+	}
+
+}
